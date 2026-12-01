@@ -15,6 +15,11 @@ authors:
 affiliations:
   - index: 1
     name: Lyles School of Civil Engineering, Purdue University, West Lafayette, IN, US
+reviewers:
+  - github: Zeitsperre
+    given-names: Trevor James
+    surname: Smith
+    orcid: 0000-0001-5393-8359
 date: 31 March 2025
 bibliography: paper.bib
 ---
